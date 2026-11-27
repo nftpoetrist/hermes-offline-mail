@@ -1,0 +1,8 @@
+[project]
+name = "hermes-offline-mail"
+version = "0.1.0"
+description = "Hermes Agent plugin: list, search and read local mail archives (mbox and Maildir)"
+requires-python = ">=3.11"
+license = "MIT"
+# Standard library only (email, html.parser).
+dependencies = []

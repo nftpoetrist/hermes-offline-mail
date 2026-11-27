@@ -1,0 +1,25 @@
+name: offline-mail
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: List, search and read local mail archives (mbox files and Maildir folders, such as Thunderbird folders, a Google Takeout export or mutt/mbsync mail) on this machine
+author: nftpoetrist
+license: MIT
+homepage: https://github.com/nftpoetrist/hermes-offline-mail
+tags: [email, mail, mbox, maildir, archive, offline]
+requires_hermes: ">=0.23.4"
+provides_tools:
+  - mail_folders
+  - mail_search
+  - mail_read
+config_schema:
+  paths:
+    type: list
+    default: []
+    description: >-
+      mbox files, Maildir folders, or folders holding them (scanned up to 8 levels deep, for example a
+      Thunderbird profile's Mail folder) to offer to the agent.
+  max_chars:
+    type: int
+    default: 12000
+    description: Characters of message text mail_read returns per call (1000-100000); longer messages are read in parts.
